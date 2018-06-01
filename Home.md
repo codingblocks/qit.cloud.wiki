@@ -12,4 +12,4 @@ The app is split into 2 main parts:
 
 Videos documenting the progress of the application:
 
-[1: What's it all about?](https://www.youtube.com/edit?o=U&video_id=6ROszaKgsm4)
+1: [What's it all about?](https://youtu.be/6ROszaKgsm4)
