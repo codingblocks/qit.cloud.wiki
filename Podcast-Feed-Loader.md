@@ -1,4 +1,3 @@
-# Podcast Feed Loader
 The Podcast Feed Loader is responsible for parsing podcast feeds and normalizing them to a search engine. This process is typically run on a schedule.
 
 Currently the process only supports Azure Search, but you can successfully run the feed without it configured.
@@ -6,7 +5,7 @@ Currently the process only supports Azure Search, but you can successfully run t
 Azure Search Documentation:
 https://docs.microsoft.com/en-us/azure/search/search-filters
 
-## Running locally
+# Running locally
 This is the simplest way to run, but it does require [Node 8.9.4](https://nodejs.org/en/download/)
 
 ```bash
@@ -18,7 +17,7 @@ npm start
 
 This will run...however you also need to set some environment variables up in order to actually update the search engine. You can find more about the settings below. This is certainly do-able, but it's not recommend to create env variables just to run a project. That's where Docker comes in.
 
-## Running locally with Docker
+# Running with Docker
 This is the *best* way to run, it requires [Docker](https://docs.docker.com/install/). 
 
 You can pass the Azure environment variables along via the command line. There are a lot of them, so it's even better to set up a .env file. (TODO: More info on the .env file)
@@ -39,7 +38,7 @@ docker run podcast-feed-loader \
 
 Note: You can run the container without any of the environment variables. It just won't update the search engine or register errors.
 
-## Notes on Deployment
+# Notes on Deployment
 Still ironing this bit out, but here are some general notes on deployment options.
 
 ### Deploying to Azure Container Instances
