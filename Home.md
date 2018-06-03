@@ -2,7 +2,7 @@ Welcome to the podcast-app wiki!
 
 The goal of the project is to provide a search engine for programming podcasts, and a corresponding app for listening to the podcasts by topic.
 
-Check out a preview of the app here: https://reverent-shirley-6c1ba7.netlify.com/
+Check out a preview of the app here: https://qit.cloud/
 
 The app is split into 2 main parts:
 1. The App (TODO more here)
