@@ -9,7 +9,7 @@ https://docs.microsoft.com/en-us/azure/search/search-filters
 This is the simplest way to run, but it does require [Node 8.9.4](https://nodejs.org/en/download/)
 
 ```bash
-cd podcast-feed-loader
+cd podcast-feed-loader/app
 npm install
 npm test
 npm start
@@ -25,6 +25,7 @@ You can pass the Azure environment variables along via the command line. There a
 We're also setup to monitor with Airbrake, these also require environment variables.
 
 ```bash
+cd podcast-feed-loader
 docker build -f Dockerfile.podcast-feed-loader . -t podcast-feed-loader
 docker run podcast-feed-loader \
   -e SEARCH_PROVIDER='Azure' \
