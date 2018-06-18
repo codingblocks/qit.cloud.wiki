@@ -8,8 +8,11 @@ The app is split into 2 main parts:
 1. The App (TODO more here)
 2. [Podcast Feed Loader](https://github.com/codingblocks/podcast-app/wiki/Podcast-Feed-Loader)
 
-## Dev Diary
+## QIT Dev Diary
 
 Videos documenting the progress of the application:
 
-1: [What's it all about?](https://youtu.be/6ROszaKgsm4)
+1. [Dev Podcasts by Topic](https://youtu.be/6ROszaKgsm4)
+1. [Rewritten to React!](https://youtu.be/qLOf-OkDjSM)
+1. [UX, DevOps, and Analytics](https://youtu.be/6acnVne8oCY)
+1. [Sharing, Drag'n'Drop, Post-Commit Hooks](https://youtu.be/bRXv4vd6EmY)
