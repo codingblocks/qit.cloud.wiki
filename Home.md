@@ -16,3 +16,4 @@ Videos documenting the progress of the application:
 1. [Rewritten to React!](https://youtu.be/qLOf-OkDjSM)
 1. [UX, DevOps, and Analytics](https://youtu.be/6acnVne8oCY)
 1. [Sharing, Drag'n'Drop, Post-Commit Hooks](https://youtu.be/bRXv4vd6EmY)
+1. [QIT: Caching, Testing, Project Management](https://youtu.be/NTanPba9mZM)
