@@ -6,4 +6,5 @@ This page to to document which tools are used for accessibility (a11y) testing a
 1. Open Chrome's devtools
 1. Select the aXe tab
 1. Click the **ANALYZE** button
+
 The report will display in few minutes.
