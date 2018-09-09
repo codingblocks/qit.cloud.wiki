@@ -5,4 +5,4 @@ This page to to document which tools are used for accessibility (a11y) testing a
 1. Navigate to the page you want to test
 1. Open Chrome's devtools
 1. Select the aXe tab
-1. Click the **ANALYZE **button
+1. Click the **ANALYZE ** button
