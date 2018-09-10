@@ -17,3 +17,9 @@ Videos documenting the progress of the application:
 1. [UX, DevOps, and Analytics](https://youtu.be/6acnVne8oCY)
 1. [Sharing, Drag'n'Drop, Post-Commit Hooks](https://youtu.be/bRXv4vd6EmY)
 1. [QIT: Caching, Testing, Project Management](https://youtu.be/NTanPba9mZM)
+
+## QIT Testing Resources
+
+1. Unit Testing
+1. End to End Testing
+1. [Accessibility (a11y) Testing](https://github.com/codingblocks/podcast-app/wiki/Accessibility-(a11y)-Testing)
