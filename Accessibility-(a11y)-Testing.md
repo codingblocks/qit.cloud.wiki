@@ -9,7 +9,7 @@ This page to to document which tools are used for accessibility (a11y) testing a
 
 The report will display in few minutes.  The test only executes on the current page.
 
-## Accessibility (a11y) Resources
+## Resources
 
 * [Contrast Suggestion Webapp](https://app.contrast-finder.org/?lang=en)
 * General a11y information: https://a11yproject.com/
